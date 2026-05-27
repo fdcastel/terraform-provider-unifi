@@ -279,3 +279,5 @@ require (
 )
 
 tool github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs
+
+replace github.com/ubiquiti-community/go-unifi => github.com/fdcastel/go-unifi v1.34.0
